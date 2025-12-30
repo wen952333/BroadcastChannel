@@ -15,6 +15,7 @@
     "postinstall": "test -d .git && simple-git-hooks || true"
   },
   "dependencies": {
+    "@astrojs/node": "^9.5.0",
     "@astrojs/rss": "^4.0.13",
     "@sentry/astro": "^10.25.0",
     "cheerio": "1.0.0-rc.12",
@@ -30,7 +31,6 @@
     "@antfu/eslint-config": "^6.2.0",
     "@astrojs/cloudflare": "^12.6.10",
     "@astrojs/netlify": "^6.6.0",
-    "@astrojs/node": "^9.5.0",
     "@astrojs/vercel": "^9.0.0",
     "@types/prismjs": "^1.26.5",
     "astro": "^5.15.7",
